@@ -18,7 +18,7 @@ docker compose up -d --build
 
 ## ۲. نصب پکیج در لاراول
 ```bash
-composer require your-vendor/laravel-tinyasr
+composer require rezahajrahimi/laravel-tinyasr
 php artisan vendor:publish --tag=tinyasr-config
 ```
 در `.env`:
@@ -78,7 +78,7 @@ public function handle(AudioTranscribed $event): void
 - خروجی واقعی: **~15× تا 18× real-time** با مصرف حافظه حدود **~190–280 MiB RAM**.
 
 ## ۵. انتشار روی GitHub و استفاده در چند پروژه
-قبل از `git push`، نام `your-vendor/laravel-tinyasr` را در `composer.json` و این README با نام کاربری GitHub خود جایگزین کنید.
+قبل از `git push`، نام `rezahajrahimi/laravel-tinyasr` را در `composer.json` و این README با نام کاربری GitHub خود جایگزین کنید.
 بعد از push روی GitHub، در هر پروژه لاراولی بدون نیاز به Packagist هم می‌توانید از آن استفاده کنید:
 ```json
 {

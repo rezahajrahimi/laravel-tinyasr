@@ -1,5 +1,5 @@
 {
-    "name": "your-vendor/laravel-tinyasr",
+    "name": "rezahajrahimi/laravel-tinyasr",
     "description": "Fast, lightweight speech-to-text (ASR) Laravel package powered by tinyasr (with first-class Persian support and self-hosted Rust server).",
     "keywords": [
         "laravel",
