@@ -1,0 +1,16 @@
+services:
+  tinyasr:
+    build:
+      context: .
+      args:
+        MODEL_NAME: fa
+    container_name: tinyasr-server
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      TINYASR_THREADS: "1"
+      TINYASR_MAX_CONCURRENCY: "4"
+      TINYASR_DEFAULT_LANG: "fa"
+      TINYASR_DEFAULT_BEAM: "4"
+      TINYASR_API_KEY: ""

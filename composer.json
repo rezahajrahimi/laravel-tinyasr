@@ -1,0 +1,39 @@
+{
+    "name": "your-vendor/laravel-tinyasr",
+    "description": "Fast, lightweight speech-to-text (ASR) Laravel package powered by tinyasr (with first-class Persian support and self-hosted Rust server).",
+    "keywords": [
+        "laravel",
+        "asr",
+        "speech-to-text",
+        "persian",
+        "farsi",
+        "tinyasr",
+        "transcription"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/queue": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TinyAsr\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "TinyAsr\\TinyAsrServiceProvider"
+            ],
+            "aliases": {
+                "TinyAsr": "TinyAsr\\Facades\\TinyAsr"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

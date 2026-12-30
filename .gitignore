@@ -1,0 +1,7 @@
+/vendor/
+composer.lock
+.env
+.phpunit.result.cache
+server/target/
+server/vendor/
+server/models/
